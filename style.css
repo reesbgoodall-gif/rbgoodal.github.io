@@ -502,6 +502,102 @@ a:focus-visible {
   color: var(--accent);
 }
 
+.resume-page.page-center {
+  max-width: 1200px;
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  text-align: left;
+}
+
+.resume-viewer h2,
+.contact h2 {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.resume-frame {
+  width: 100%;
+  aspect-ratio: 8.5 / 11;
+  background: var(--secondary);
+  border: 2px solid var(--primary);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.resume-frame object {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.resume-frame p {
+  margin: 0;
+  padding: 2rem;
+}
+
+.resume-download {
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+}
+
+.contact-intro {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.contact-form {
+  padding: 1.5rem;
+  background: var(--secondary);
+  border-radius: 6px;
+}
+
+.field {
+  margin-bottom: 1.1rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  border: 2px solid var(--primary);
+  border-radius: 4px;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.contact-form .button {
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
 @media (max-width: 600px) {
   .story-grid {
     grid-template-columns: 1fr;
