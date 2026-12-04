@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Rees Goodall</title>
+  <meta name="description" content="Resume and contact form for Rees Goodall.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Rees Goodall</a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="podcasting.html">Podcasting</a></li>
+        <li><a href="resume.html" aria-current="page">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="podcast-page page-center resume-page">
+    <h1 class="page-title">Resume</h1>
+
+    <div class="resume-grid">
+
+      <section class="resume-viewer" aria-labelledby="resume-heading">
+        <h2 id="resume-heading">My Resume</h2>
+        <div class="resume-frame">
+          <object data="resume.pdf#view=FitH" type="application/pdf" aria-label="Rees Goodall resume (PDF)">
+            <p>Your browser can't show the PDF here. <a href="resume.pdf">Open or download my resume</a> instead.</p>
+          </object>
+        </div>
+        <p class="resume-download"><a href="resume.pdf" download>Download the PDF</a></p>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get in touch</h2>
+        <p class="contact-intro">Have a question or an opportunity? Send me a message and I'll get back to you.</p>
+
+        <form class="contact-form" action="mailto:rbgoodal@asu.edu" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="reason">Reason for contacting</label>
+            <select id="reason" name="reason">
+              <option>Job or internship opportunity</option>
+              <option>Interview request</option>
+              <option>Collaboration</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+
+          <button class="button" type="submit">Send message</button>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rees Goodall. Built for CIS 300.</p>
+    <p><a href="mailto:rbgoodal@asu.edu">rbgoodal@asu.edu</a></p>
+  </footer>
+
+</body>
+</html>
